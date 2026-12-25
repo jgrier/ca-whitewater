@@ -1,5 +1,5 @@
 window.FLOWS = {
-  "generated_at": "2026-12-25T07:25:05Z",
+  "generated_at": "2026-12-25T14:59:43Z",
   "flows": {
     "lower-american-ii": {
       "name": "American at Fair Oaks",
@@ -7,8 +7,8 @@ window.FLOWS = {
       "good_min": 1500,
       "good_max": 4000,
       "link": "https://www.dreamflows.com/graphs/day.076.php",
-      "cfs": 1230.0,
-      "ts": "2026-12-24T22:15:00.000-08:00",
+      "cfs": 1210.0,
+      "ts": "2026-12-25T06:00:00.000-08:00",
       "src": "usgs"
     },
     "ef-carson-overnight-ii": {
@@ -17,8 +17,8 @@ window.FLOWS = {
       "good_min": 700,
       "good_max": 3000,
       "link": "https://www.dreamflows.com/graphs/day.127.php",
-      "cfs": 84.6,
-      "ts": "2026-12-24T22:15:00.000-08:00",
+      "cfs": 91.0,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "klamath-iron-gate-sarah": {
@@ -27,8 +27,8 @@ window.FLOWS = {
       "good_min": 1200,
       "good_max": 4000,
       "link": "https://www.dreamflows.com/graphs/day.003.php",
-      "cfs": 933.0,
-      "ts": "2026-12-24T19:15:00.000-08:00",
+      "cfs": 949.0,
+      "ts": "2026-12-25T05:15:00.000-08:00",
       "src": "usgs"
     },
     "trinity-lewiston-junction": {
@@ -37,8 +37,8 @@ window.FLOWS = {
       "good_min": 500,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.008.php",
-      "cfs": 305.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 311.0,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "mokelumne-electra-ii": {
@@ -46,10 +46,7 @@ window.FLOWS = {
       "low_min": 450,
       "good_min": 700,
       "good_max": 1500,
-      "link": "https://www.dreamflows.com/graphs/day.388.php",
-      "cfs": 681.0,
-      "ts": "2026-12-24 19:00",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.388.php"
     },
     "lower-kern-town-run": {
       "name": "Kern below Isabella",
@@ -57,8 +54,8 @@ window.FLOWS = {
       "good_min": 800,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.105.php",
-      "cfs": 331.0,
-      "ts": "2026-12-24 22:15",
+      "cfs": 326.0,
+      "ts": "2026-12-25 06:15",
       "src": "dreamflows"
     },
     "sacramento-redding-anderson": {
@@ -67,8 +64,8 @@ window.FLOWS = {
       "good_min": 5000,
       "good_max": 15000,
       "link": "https://www.dreamflows.com/graphs/day.089.php",
-      "cfs": 3210.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 3220.0,
+      "ts": "2026-12-25T06:00:00.000-08:00",
       "src": "usgs"
     },
     "russian-cloverdale-healdsburg": {
@@ -77,8 +74,8 @@ window.FLOWS = {
       "good_min": 400,
       "good_max": 1500,
       "link": "https://www.dreamflows.com/graphs/day.286.php",
-      "cfs": 259.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 1090.0,
+      "ts": "2026-12-25T05:00:00.000-08:00",
       "src": "usgs"
     },
     "stanislaus-camp-9-parrotts": {
@@ -86,10 +83,7 @@ window.FLOWS = {
       "low_min": 500,
       "good_min": 700,
       "good_max": 2000,
-      "link": "https://www.dreamflows.com/graphs/day.084.php",
-      "cfs": 826.0,
-      "ts": "2026-12-24 19:00",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.084.php"
     },
     "trinity-junction-burnt-ranch": {
       "name": "Trinity at Douglas City",
@@ -107,8 +101,8 @@ window.FLOWS = {
       "good_min": 1500,
       "good_max": 5000,
       "link": "https://www.dreamflows.com/graphs/day.003.php",
-      "cfs": 1450.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 1480.0,
+      "ts": "2026-12-25T06:00:00.000-08:00",
       "src": "usgs"
     },
     "truckee-tahoe-river-ranch": {
@@ -116,8 +110,8 @@ window.FLOWS = {
       "low_min": 150,
       "good_min": 300,
       "good_max": 800,
-      "cfs": 77.6,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 75.5,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "cache-creek-upper": {
@@ -127,7 +121,7 @@ window.FLOWS = {
       "good_max": 2000,
       "link": "https://www.dreamflows.com/graphs/day.394.php",
       "cfs": 1.0,
-      "ts": "2026-12-24 22:30",
+      "ts": "2026-12-25 06:30",
       "src": "dreamflows"
     },
     "smith-jed-smith-mouth": {
@@ -136,8 +130,8 @@ window.FLOWS = {
       "good_min": 2000,
       "good_max": 8000,
       "link": "https://www.dreamflows.com/graphs/day.001.php",
-      "cfs": 10100.0,
-      "ts": "2026-12-24T21:45:00.000-08:00",
+      "cfs": 11400.0,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "cosumnes-michigan-bar": {
@@ -146,8 +140,8 @@ window.FLOWS = {
       "good_min": 800,
       "good_max": 2000,
       "link": "https://www.dreamflows.com/graphs/day.077.php",
-      "cfs": 84.2,
-      "ts": "2026-12-24T21:30:00.000-08:00",
+      "cfs": 102.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "sf-eel-leggett-piercy": {
@@ -156,8 +150,8 @@ window.FLOWS = {
       "good_min": 800,
       "good_max": 4000,
       "link": "https://www.dreamflows.com/graphs/day.024.php",
-      "cfs": 352.0,
-      "ts": "2026-12-24T21:30:00.000-08:00",
+      "cfs": 3640.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "bear-river-dog-bar": {
@@ -167,7 +161,7 @@ window.FLOWS = {
       "good_max": 1500,
       "link": "https://www.dreamflows.com/graphs/day.067.php",
       "cfs": 128.0,
-      "ts": "2026-12-24 22:30",
+      "ts": "2026-12-25 05:30",
       "src": "dreamflows"
     },
     "putah-creek-below-monticello": {
@@ -176,7 +170,7 @@ window.FLOWS = {
       "good_min": 450,
       "good_max": 900,
       "cfs": 101.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "ts": "2026-12-25T05:00:00.000-08:00",
       "src": "usgs"
     },
     "west-carson": {
@@ -185,8 +179,8 @@ window.FLOWS = {
       "good_min": 300,
       "good_max": 800,
       "link": "https://www.dreamflows.com/graphs/day.714.php",
-      "cfs": 17.0,
-      "ts": "2026-12-24T21:45:00.000-08:00",
+      "cfs": 15.9,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "owens-pleasant-valley-bishop": {
@@ -202,7 +196,7 @@ window.FLOWS = {
       "good_max": 2400,
       "link": "https://www.dreamflows.com/graphs/day.378.php",
       "raw": "Low",
-      "ts": "2026-12-24 16:00",
+      "ts": "2026-12-25 00:00",
       "src": "dreamflows"
     },
     "van-duzen-grizzly": {
@@ -211,8 +205,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 4000,
       "link": "https://www.dreamflows.com/graphs/day.018.php",
-      "cfs": 2130.0,
-      "ts": "2026-12-24T21:15:00.000-08:00",
+      "cfs": 4410.0,
+      "ts": "2026-12-25T05:15:00.000-08:00",
       "src": "usgs"
     },
     "walker-main-stem": {
@@ -221,8 +215,8 @@ window.FLOWS = {
       "good_min": 500,
       "good_max": 1200,
       "link": "https://www.dreamflows.com/graphs/day.140.php",
-      "cfs": 55.0,
-      "ts": "2026-12-24 20:30",
+      "cfs": 46.0,
+      "ts": "2026-12-25 06:30",
       "src": "dreamflows"
     },
     "feather-oroville-thermalito": {
@@ -237,8 +231,8 @@ window.FLOWS = {
       "good_min": 1200,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.075.php",
-      "cfs": 432.0,
-      "ts": "2026-12-24 22:15",
+      "cfs": 223.0,
+      "ts": "2026-12-25 06:45",
       "src": "dreamflows"
     },
     "upper-sac-box-sims-iii": {
@@ -247,8 +241,8 @@ window.FLOWS = {
       "good_min": 1200,
       "good_max": 3500,
       "link": "https://www.dreamflows.com/graphs/day.040.php",
-      "cfs": 348.0,
-      "ts": "2026-12-24T19:30:00.000-08:00",
+      "cfs": 389.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "truckee-floriston": {
@@ -256,8 +250,8 @@ window.FLOWS = {
       "low_min": 400,
       "good_min": 800,
       "good_max": 2500,
-      "cfs": 264.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 267.0,
+      "ts": "2026-12-25T06:00:00.000-08:00",
       "src": "usgs"
     },
     "kings-banzai-iii": {
@@ -266,8 +260,8 @@ window.FLOWS = {
       "good_min": 1500,
       "good_max": 8000,
       "link": "https://www.dreamflows.com/graphs/day.100.php",
-      "cfs": 296.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 303.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "klamath-hells-corner-iii": {
@@ -276,8 +270,8 @@ window.FLOWS = {
       "good_min": 1500,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.519.php",
-      "cfs": 874.0,
-      "ts": "2026-12-24T21:45:00.000-08:00",
+      "cfs": 860.0,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "cache-rumsey": {
@@ -286,8 +280,8 @@ window.FLOWS = {
       "good_min": 700,
       "good_max": 3500,
       "link": "https://www.dreamflows.com/graphs/day.587.php",
-      "cfs": 22.3,
-      "ts": "2026-12-24T21:45:00.000-08:00",
+      "cfs": 27.2,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "trinity-pigeon-point": {
@@ -306,8 +300,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.105.php",
-      "cfs": 331.0,
-      "ts": "2026-12-24 22:15",
+      "cfs": 326.0,
+      "ts": "2026-12-25 06:15",
       "src": "dreamflows"
     },
     "mccloud-ah-di-na": {
@@ -315,10 +309,7 @@ window.FLOWS = {
       "low_min": 400,
       "good_min": 600,
       "good_max": 1500,
-      "link": "https://www.dreamflows.com/graphs/day.043.php",
-      "cfs": 206.0,
-      "ts": "2026-12-24 19:15",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.043.php"
     },
     "cal-salmon-sf": {
       "name": "Salmon at Somes Bar",
@@ -326,8 +317,8 @@ window.FLOWS = {
       "good_min": 1500,
       "good_max": 3500,
       "link": "https://www.dreamflows.com/graphs/day.006.php",
-      "cfs": 683.0,
-      "ts": "2026-12-24T21:30:00.000-08:00",
+      "cfs": 783.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "sf-eel-big-bend-piercy": {
@@ -336,8 +327,8 @@ window.FLOWS = {
       "good_min": 1500,
       "good_max": 6000,
       "link": "https://www.dreamflows.com/graphs/day.024.php",
-      "cfs": 352.0,
-      "ts": "2026-12-24T21:30:00.000-08:00",
+      "cfs": 3640.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "main-eel-dos-rios-alderpoint": {
@@ -346,8 +337,8 @@ window.FLOWS = {
       "good_min": 2000,
       "good_max": 8000,
       "link": "https://www.dreamflows.com/graphs/day.022.php",
-      "cfs": 1480.0,
-      "ts": "2026-12-24T21:15:00.000-08:00",
+      "cfs": 4900.0,
+      "ts": "2026-12-25T05:15:00.000-08:00",
       "src": "usgs"
     },
     "nf-feather-rock-creek": {
@@ -355,10 +346,7 @@ window.FLOWS = {
       "low_min": 600,
       "good_min": 800,
       "good_max": 2000,
-      "link": "https://www.dreamflows.com/graphs/day.051.php",
-      "cfs": 281.0,
-      "ts": "2026-12-24 17:00",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.051.php"
     },
     "upper-kern-camp-3-limestone": {
       "name": "Kern at Kernville",
@@ -367,7 +355,7 @@ window.FLOWS = {
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.104.php",
       "cfs": 329.0,
-      "ts": "2026-12-24 22:15",
+      "ts": "2026-12-25 06:15",
       "src": "dreamflows"
     },
     "alameda-creek-sunol-niles": {
@@ -376,8 +364,8 @@ window.FLOWS = {
       "good_min": 500,
       "good_max": 1500,
       "link": "https://www.dreamflows.com/graphs/day.421.php",
-      "cfs": 27.5,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 28.4,
+      "ts": "2026-12-25T05:00:00.000-08:00",
       "src": "usgs"
     },
     "nf-american-shirttail": {
@@ -385,8 +373,8 @@ window.FLOWS = {
       "low_min": 400,
       "good_min": 700,
       "good_max": 2000,
-      "cfs": 138.0,
-      "ts": "2026-12-24T21:15:00.000-08:00",
+      "cfs": 167.0,
+      "ts": "2026-12-25T05:15:00.000-08:00",
       "src": "usgs"
     },
     "arroyo-seco": {
@@ -395,8 +383,8 @@ window.FLOWS = {
       "good_min": 250,
       "good_max": 500,
       "link": "https://www.dreamflows.com/graphs/day.239.php",
-      "cfs": 25.0,
-      "ts": "2026-12-24 22:15",
+      "cfs": 28.0,
+      "ts": "2026-12-25 06:15",
       "src": "dreamflows"
     },
     "little-sur-river": {
@@ -405,8 +393,8 @@ window.FLOWS = {
       "good_min": 500,
       "good_max": 1500,
       "link": "https://www.dreamflows.com/graphs/day.050.php",
-      "cfs": 28.7,
-      "ts": "2026-12-24T21:45:00.000-08:00",
+      "cfs": 71.6,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "mad-river-ruth": {
@@ -414,8 +402,8 @@ window.FLOWS = {
       "low_min": 400,
       "good_min": 700,
       "good_max": 2500,
-      "cfs": 408.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 922.0,
+      "ts": "2026-12-25T06:00:00.000-08:00",
       "src": "usgs"
     },
     "outlet-tomki": {
@@ -424,8 +412,8 @@ window.FLOWS = {
       "good_min": 1200,
       "good_max": 5000,
       "link": "https://www.dreamflows.com/graphs/day.113.php",
-      "cfs": 291.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 2930.0,
+      "ts": "2026-12-25T05:00:00.000-08:00",
       "src": "usgs"
     },
     "nf-american-chamberlain": {
@@ -433,8 +421,8 @@ window.FLOWS = {
       "low_min": 500,
       "good_min": 900,
       "good_max": 2500,
-      "cfs": 138.0,
-      "ts": "2026-12-24T21:15:00.000-08:00",
+      "cfs": 167.0,
+      "ts": "2026-12-25T05:15:00.000-08:00",
       "src": "usgs"
     },
     "mf-american-oxbow-greenwood-iv": {
@@ -443,8 +431,8 @@ window.FLOWS = {
       "good_min": 1200,
       "good_max": 2000,
       "link": "https://www.dreamflows.com/graphs/day.070.php",
-      "cfs": 309.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 707.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "tuolumne-main": {
@@ -453,8 +441,8 @@ window.FLOWS = {
       "good_min": 2200,
       "good_max": 2800,
       "link": "https://www.dreamflows.com/graphs/day.090.php",
-      "cfs": 751.0,
-      "ts": "2026-12-24 23:00",
+      "cfs": 759.0,
+      "ts": "2026-12-25 07:00",
       "src": "dreamflows"
     },
     "upper-kern-thunder-run": {
@@ -464,7 +452,7 @@ window.FLOWS = {
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.682.php",
       "cfs": 47.0,
-      "ts": "2026-12-24 22:00",
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "lower-kern-miracle-democrat": {
@@ -473,8 +461,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 3000,
       "link": "https://www.dreamflows.com/graphs/day.105.php",
-      "cfs": 331.0,
-      "ts": "2026-12-24 22:15",
+      "cfs": 326.0,
+      "ts": "2026-12-25 06:15",
       "src": "dreamflows"
     },
     "kaweah-upper-6": {
@@ -483,8 +471,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 3000,
       "link": "https://www.dreamflows.com/graphs/day.103.php",
-      "cfs": 141.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 148.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "upper-sac-box-gibson": {
@@ -493,8 +481,8 @@ window.FLOWS = {
       "good_min": 800,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.040.php",
-      "cfs": 348.0,
-      "ts": "2026-12-24T19:30:00.000-08:00",
+      "cfs": 389.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "goodwin-canyon-iv": {
@@ -504,7 +492,7 @@ window.FLOWS = {
       "good_max": 3000,
       "link": "https://www.dreamflows.com/graphs/day.758.php",
       "cfs": 200.0,
-      "ts": "2026-12-24 23:45",
+      "ts": "2026-12-25 10:00",
       "src": "dreamflows"
     },
     "nf-smith-low-divide": {
@@ -513,8 +501,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 4000,
       "link": "https://www.dreamflows.com/graphs/day.162.php",
-      "cfs": 3535.0,
-      "ts": "2026-12-24 20:45",
+      "cfs": 3828.0,
+      "ts": "2026-12-25 05:45",
       "src": "dreamflows"
     },
     "sf-smith-gorge": {
@@ -523,8 +511,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 3000,
       "link": "https://www.dreamflows.com/graphs/day.164.php",
-      "cfs": 4474.0,
-      "ts": "2026-12-24 21:45",
+      "cfs": 4848.0,
+      "ts": "2026-12-25 06:45",
       "src": "dreamflows"
     },
     "mf-smith-oregon-hole": {
@@ -533,8 +521,8 @@ window.FLOWS = {
       "good_min": 800,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.163.php",
-      "cfs": 1788.0,
-      "ts": "2026-12-24 20:45",
+      "cfs": 1932.0,
+      "ts": "2026-12-25 05:45",
       "src": "dreamflows"
     },
     "nf-yuba-goodyears": {
@@ -543,8 +531,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.057.php",
-      "cfs": 165.0,
-      "ts": "2026-12-24T21:45:00.000-08:00",
+      "cfs": 175.0,
+      "ts": "2026-12-25T01:45:00.000-08:00",
       "src": "usgs"
     },
     "pit-5": {
@@ -552,10 +540,7 @@ window.FLOWS = {
       "low_min": 700,
       "good_min": 1000,
       "good_max": 2500,
-      "link": "https://www.dreamflows.com/graphs/day.049.php",
-      "cfs": 455.0,
-      "ts": "2026-12-24 17:00",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.049.php"
     },
     "pit-falls": {
       "name": "Pit below Pit 1 PH",
@@ -563,8 +548,8 @@ window.FLOWS = {
       "good_min": 900,
       "good_max": 1500,
       "link": "https://www.dreamflows.com/graphs/day.213.php",
-      "cfs": 1490.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 1270.0,
+      "ts": "2026-12-25T05:00:00.000-08:00",
       "src": "usgs"
     },
     "merced-el-portal-iv": {
@@ -573,8 +558,8 @@ window.FLOWS = {
       "good_min": 3000,
       "good_max": 5000,
       "link": "https://www.dreamflows.com/graphs/day.225.php",
-      "cfs": 189.0,
-      "ts": "2026-12-24 22:15",
+      "cfs": 184.0,
+      "ts": "2026-12-25 06:15",
       "src": "dreamflows"
     },
     "sf-yuba-bridgeport": {
@@ -583,8 +568,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 2000,
       "link": "https://www.dreamflows.com/graphs/day.065.php",
-      "cfs": 87.0,
-      "ts": "2026-12-24 18:00",
+      "cfs": 104.0,
+      "ts": "2026-12-25 05:00",
       "src": "dreamflows"
     },
     "upper-mccloud-fowler": {
@@ -592,20 +577,14 @@ window.FLOWS = {
       "low_min": 1000,
       "good_min": 1500,
       "good_max": 3000,
-      "link": "https://www.dreamflows.com/graphs/day.043.php",
-      "cfs": 206.0,
-      "ts": "2026-12-24 19:15",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.043.php"
     },
     "nf-mokelumne-tiger": {
       "name": "NF Mokelumne above Tiger Cr Afterbay",
       "low_min": 500,
       "good_min": 700,
       "good_max": 1200,
-      "link": "https://www.dreamflows.com/graphs/day.385.php",
-      "cfs": 93.0,
-      "ts": "2026-12-24 17:00",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.385.php"
     },
     "sf-yuba-edwards-washington": {
       "name": "SF Yuba at Hwy 49 Bridge",
@@ -613,8 +592,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.065.php",
-      "cfs": 87.0,
-      "ts": "2026-12-24 18:00",
+      "cfs": 104.0,
+      "ts": "2026-12-25 05:00",
       "src": "dreamflows"
     },
     "sf-cal-salmon-limestone-matthews": {
@@ -623,8 +602,8 @@ window.FLOWS = {
       "good_min": 3000,
       "good_max": 5500,
       "link": "https://www.dreamflows.com/graphs/day.006.php",
-      "cfs": 683.0,
-      "ts": "2026-12-24T21:30:00.000-08:00",
+      "cfs": 783.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "west-walker-rock-garden": {
@@ -633,8 +612,8 @@ window.FLOWS = {
       "good_min": 500,
       "good_max": 1500,
       "link": "https://www.dreamflows.com/graphs/day.140.php",
-      "cfs": 55.0,
-      "ts": "2026-12-24 20:30",
+      "cfs": 46.0,
+      "ts": "2026-12-25 06:30",
       "src": "dreamflows"
     },
     "piru-creek": {
@@ -652,8 +631,8 @@ window.FLOWS = {
       "good_min": 2500,
       "good_max": 5000,
       "link": "https://www.dreamflows.com/graphs/day.225.php",
-      "cfs": 189.0,
-      "ts": "2026-12-24 22:15",
+      "cfs": 184.0,
+      "ts": "2026-12-25 06:15",
       "src": "dreamflows"
     },
     "clear-creek-whiskeytown": {
@@ -663,7 +642,7 @@ window.FLOWS = {
       "good_max": 800,
       "link": "https://www.dreamflows.com/graphs/day.037.php",
       "cfs": 307.0,
-      "ts": "2026-12-24T21:45:00.000-08:00",
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "sespe-creek": {
@@ -673,7 +652,7 @@ window.FLOWS = {
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.687.php",
       "cfs": 1.97,
-      "ts": "2026-12-24T21:40:00.000-08:00",
+      "ts": "2026-12-25T05:40:00.000-08:00",
       "src": "usgs"
     },
     "arroyo-valle": {
@@ -682,8 +661,8 @@ window.FLOWS = {
       "good_min": 600,
       "good_max": 2000,
       "link": "https://www.dreamflows.com/graphs/day.397.php",
-      "cfs": 0.39,
-      "ts": "2026-12-24T21:45:00.000-08:00",
+      "cfs": 0.71,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     },
     "hayfork-creek": {
@@ -693,7 +672,7 @@ window.FLOWS = {
       "good_max": 3500,
       "link": "https://www.dreamflows.com/graphs/day.013.php",
       "raw": "Low",
-      "ts": "2026-12-24 22:30",
+      "ts": "2026-12-25 06:30",
       "src": "dreamflows"
     },
     "upper-sac-box-dunsmuir": {
@@ -702,8 +681,8 @@ window.FLOWS = {
       "good_min": 600,
       "good_max": 1500,
       "link": "https://www.dreamflows.com/graphs/day.040.php",
-      "cfs": 348.0,
-      "ts": "2026-12-24T19:30:00.000-08:00",
+      "cfs": 389.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "cherry-creek": {
@@ -712,8 +691,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 1400,
       "link": "https://www.dreamflows.com/graphs/day.088.php",
-      "cfs": 686.0,
-      "ts": "2026-12-24 22:45",
+      "cfs": 691.0,
+      "ts": "2026-12-25 06:45",
       "src": "dreamflows"
     },
     "forks-of-the-kern": {
@@ -722,8 +701,8 @@ window.FLOWS = {
       "good_min": 800,
       "good_max": 3000,
       "link": "https://www.dreamflows.com/graphs/day.681.php",
-      "cfs": 254.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 282.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "mf-feather-devils-canyon": {
@@ -732,8 +711,8 @@ window.FLOWS = {
       "good_min": 1700,
       "good_max": 2300,
       "link": "https://www.dreamflows.com/graphs/day.054.php",
-      "cfs": 262.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 384.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "mf-feather-bald-rock": {
@@ -742,8 +721,8 @@ window.FLOWS = {
       "good_min": 675,
       "good_max": 925,
       "link": "https://www.dreamflows.com/graphs/day.054.php",
-      "cfs": 262.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 384.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "burnt-ranch-gorge": {
@@ -759,8 +738,8 @@ window.FLOWS = {
       "good_min": 1200,
       "good_max": 3500,
       "link": "https://www.dreamflows.com/graphs/day.006.php",
-      "cfs": 683.0,
-      "ts": "2026-12-24T21:30:00.000-08:00",
+      "cfs": 783.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "giant-gap-nf-american": {
@@ -768,8 +747,8 @@ window.FLOWS = {
       "low_min": 700,
       "good_min": 1000,
       "good_max": 2500,
-      "cfs": 138.0,
-      "ts": "2026-12-24T21:15:00.000-08:00",
+      "cfs": 167.0,
+      "ts": "2026-12-25T05:15:00.000-08:00",
       "src": "usgs"
     },
     "fordyce-creek": {
@@ -777,10 +756,7 @@ window.FLOWS = {
       "low_min": 200,
       "good_min": 300,
       "good_max": 500,
-      "link": "https://www.dreamflows.com/graphs/day.063.php",
-      "cfs": 11.0,
-      "ts": "2026-12-24 19:15",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.063.php"
     },
     "kaweah-hospital-rock": {
       "name": "Kaweah at Three Rivers",
@@ -788,8 +764,8 @@ window.FLOWS = {
       "good_min": 800,
       "good_max": 1500,
       "link": "https://www.dreamflows.com/graphs/day.103.php",
-      "cfs": 141.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 148.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "dinkey-creek": {
@@ -804,8 +780,8 @@ window.FLOWS = {
       "low_min": 700,
       "good_min": 900,
       "good_max": 1500,
-      "cfs": 138.0,
-      "ts": "2026-12-24T21:15:00.000-08:00",
+      "cfs": 167.0,
+      "ts": "2026-12-25T05:15:00.000-08:00",
       "src": "usgs"
     },
     "upper-kings-garlic-falls": {
@@ -814,8 +790,8 @@ window.FLOWS = {
       "good_min": 1200,
       "good_max": 2000,
       "link": "https://www.dreamflows.com/graphs/day.100.php",
-      "cfs": 296.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 303.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "middle-kings": {
@@ -824,8 +800,8 @@ window.FLOWS = {
       "good_min": 1200,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.100.php",
-      "cfs": 296.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 303.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "sf-american-golden-gate": {
@@ -841,8 +817,8 @@ window.FLOWS = {
       "good_min": 1400,
       "good_max": 1600,
       "link": "https://www.dreamflows.com/graphs/day.074.php",
-      "cfs": 78.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 79.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "rubicon": {
@@ -852,7 +828,7 @@ window.FLOWS = {
       "good_max": 1500,
       "link": "https://www.dreamflows.com/graphs/day.684.php",
       "cfs": 7.0,
-      "ts": "2026-12-24 22:45",
+      "ts": "2026-12-25 06:45",
       "src": "dreamflows"
     },
     "nf-mokelumne-devils-nose": {
@@ -860,10 +836,7 @@ window.FLOWS = {
       "low_min": 700,
       "good_min": 900,
       "good_max": 1500,
-      "link": "https://www.dreamflows.com/graphs/day.384.php",
-      "cfs": 37.0,
-      "ts": "2026-12-24 17:00",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.384.php"
     },
     "south-silver-creek": {
       "name": "South Silver above Ice House",
@@ -872,7 +845,7 @@ window.FLOWS = {
       "good_max": 200,
       "link": "https://www.dreamflows.com/graphs/day.699.php",
       "cfs": 8.0,
-      "ts": "2026-12-24 22:00",
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "nf-stanislaus-boards-v": {
@@ -881,8 +854,8 @@ window.FLOWS = {
       "good_min": 1400,
       "good_max": 2000,
       "link": "https://www.dreamflows.com/graphs/day.133.php",
-      "cfs": 307.0,
-      "ts": "2026-12-24 22:30",
+      "cfs": 312.0,
+      "ts": "2026-12-25 06:30",
       "src": "dreamflows"
     },
     "mf-stanislaus-sandbar-camp-9": {
@@ -890,20 +863,14 @@ window.FLOWS = {
       "low_min": 600,
       "good_min": 1700,
       "good_max": 2300,
-      "link": "https://www.dreamflows.com/graphs/day.083.php",
-      "cfs": 84.0,
-      "ts": "2026-12-24 17:00",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.083.php"
     },
     "nf-feather-tobin-v": {
       "name": "NF Feather below Belden Dam",
       "low_min": 1500,
       "good_min": 2000,
       "good_max": 3500,
-      "link": "https://www.dreamflows.com/graphs/day.759.php",
-      "cfs": 246.0,
-      "ts": "2026-12-24 17:00",
-      "src": "dreamflows"
+      "link": "https://www.dreamflows.com/graphs/day.759.php"
     },
     "dry-meadow-teacups": {
       "name": "Dry Meadow Creek above Kern",
@@ -912,7 +879,7 @@ window.FLOWS = {
       "good_max": 250,
       "link": "https://www.dreamflows.com/graphs/day.778.php",
       "raw": "Low",
-      "ts": "2026-12-24 21:45",
+      "ts": "2026-12-25 05:45",
       "src": "dreamflows"
     },
     "brush-creek": {
@@ -928,8 +895,8 @@ window.FLOWS = {
       "good_min": 1000,
       "good_max": 2500,
       "link": "https://www.dreamflows.com/graphs/day.100.php",
-      "cfs": 296.0,
-      "ts": "2026-12-24 22:00",
+      "cfs": 303.0,
+      "ts": "2026-12-25 06:00",
       "src": "dreamflows"
     },
     "mf-ef-kaweah": {
@@ -938,8 +905,8 @@ window.FLOWS = {
       "good_min": 600,
       "good_max": 1200,
       "link": "https://www.dreamflows.com/graphs/day.363.php",
-      "cfs": 45.0,
-      "ts": "2026-12-24 22:15",
+      "cfs": 44.0,
+      "ts": "2026-12-25 06:15",
       "src": "dreamflows"
     },
     "big-kimshew-creek": {
@@ -948,8 +915,8 @@ window.FLOWS = {
       "good_min": 750,
       "good_max": 1050,
       "link": "https://www.dreamflows.com/graphs/day.529.php",
-      "cfs": 106.0,
-      "ts": "2026-12-24 22:30",
+      "cfs": 0.0,
+      "ts": "2026-12-25 06:45",
       "src": "dreamflows"
     },
     "butte-creek": {
@@ -958,8 +925,8 @@ window.FLOWS = {
       "good_min": 400,
       "good_max": 1200,
       "link": "https://www.dreamflows.com/graphs/day.123.php",
-      "cfs": 139.0,
-      "ts": "2026-12-24T22:00:00.000-08:00",
+      "cfs": 244.0,
+      "ts": "2026-12-25T05:00:00.000-08:00",
       "src": "usgs"
     },
     "sf-cal-salmon-limestone-bluffs": {
@@ -968,8 +935,8 @@ window.FLOWS = {
       "good_min": 3500,
       "good_max": 6000,
       "link": "https://www.dreamflows.com/graphs/day.006.php",
-      "cfs": 683.0,
-      "ts": "2026-12-24T21:30:00.000-08:00",
+      "cfs": 783.0,
+      "ts": "2026-12-25T05:30:00.000-08:00",
       "src": "usgs"
     },
     "smith-river-gorges-sf-mf": {
@@ -978,8 +945,8 @@ window.FLOWS = {
       "good_min": 3500,
       "good_max": 9000,
       "link": "https://www.dreamflows.com/graphs/day.001.php",
-      "cfs": 10100.0,
-      "ts": "2026-12-24T21:45:00.000-08:00",
+      "cfs": 11400.0,
+      "ts": "2026-12-25T05:45:00.000-08:00",
       "src": "usgs"
     }
   }
